@@ -1,0 +1,1 @@
+import{i as e,o as t}from"./ui.DJ-KAMeh.js";import{t as n}from"./add-to-cart.CXq6Siu4.js";var r=document.querySelector(`[data-product-form]`);if(r){let i=r.querySelector(`[data-subtotal]`),a={locale:r.dataset.locale,currency:r.dataset.currency,digits:Number(r.dataset.digits)},o=r.dataset.price;n(r,n=>{i.value=n===null?`—`:t(e(o,n,a.digits),a)})}
